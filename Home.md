@@ -22,4 +22,7 @@
 
 * [CSS - Wikibook](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
 
+***
+
+![Moscow-Kremlin-2](https://github.com/user-attachments/assets/39d25180-3693-4900-8e81-636fac18b58b)
 
