@@ -10,7 +10,7 @@
   - [HTML](https://www.w3schools.com/html/) 
   - [CSS](https://www.w3schools.com/css/)
 
-* React development framework
+* [React development framework](https://reactjs.org/docs/getting-started.html)
 
 ***
 
