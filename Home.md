@@ -6,7 +6,7 @@
 
 * What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)
 
-* Web Page Structuring 
+* Web page structuring 
   - [HTML](https://www.w3schools.com/html/) 
   - [CSS](https://www.w3schools.com/css/)
 
