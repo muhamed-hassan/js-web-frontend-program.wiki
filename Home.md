@@ -6,6 +6,13 @@
 
 * What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)
 
+* [Web-frontend development](https://en.wikipedia.org/wiki/Front-end_web_development)
+  - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
+  - [HTML](https://en.wikipedia.org/wiki/HTML)
+  - [CSS](https://en.wikipedia.org/wiki/CSS)
+  - [Web elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-references-for-user-experience#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
+
+
 * Web page structuring 
   - [HTML](https://www.w3schools.com/html/) 
   - [CSS](https://www.w3schools.com/css/)
