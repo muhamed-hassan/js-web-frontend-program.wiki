@@ -4,6 +4,12 @@
 
 ***
 
+# Prerequisites:
+
+* [JavaScript programming language](https://github.com/muhamed-hassan/javascript-dev-foundation)
+
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)
