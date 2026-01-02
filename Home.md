@@ -12,7 +12,7 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)
+* What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)?
 
 * [Web-frontend development](https://en.wikipedia.org/wiki/Front-end_web_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
