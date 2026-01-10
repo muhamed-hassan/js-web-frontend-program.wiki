@@ -36,9 +36,7 @@
 
 # References:
 
-* [HTML](https://www.w3schools.com/html/) 
-
-* [CSS](https://www.w3schools.com/css/)
+* [w3schools](https://www.w3schools.com) 
 
 * [MDN](https://developer.mozilla.org/en-US/)
 
