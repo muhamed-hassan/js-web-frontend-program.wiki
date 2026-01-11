@@ -25,6 +25,8 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
+* [Template of REST endpoint design for frontend](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-REST-endpoint-design-for-frontend)
+
 * [React development framework](https://reactjs.org/docs/getting-started.html)
 
 ***
