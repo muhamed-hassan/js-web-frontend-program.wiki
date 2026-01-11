@@ -23,12 +23,7 @@
     - [HTML](https://en.wikipedia.org/wiki/HTML) 
     - [CSS](https://en.wikipedia.org/wiki/CSS)
 
-* [Web service](https://en.wikipedia.org/wiki/Web_service)
-  - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
-  - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
-  - [JSON](https://en.wikipedia.org/wiki/JSON)
-  - [URL](https://en.wikipedia.org/wiki/URL)
+* [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
 * [React development framework](https://reactjs.org/docs/getting-started.html)
 
