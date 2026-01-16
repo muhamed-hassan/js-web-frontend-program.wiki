@@ -12,7 +12,8 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* What is [AJAX](https://github.com/muhamed-hassan/js-web-frontend-program/wiki/AJAX)?
+* What is [AJAX](https://en.wikipedia.org/wiki/Ajax_(programming))?
+  - What is [XMLHttpRequest](https://en.wikipedia.org/wiki/XMLHttpRequest)?
 
 * [What is XML?](https://en.wikipedia.org/wiki/XML)
 
