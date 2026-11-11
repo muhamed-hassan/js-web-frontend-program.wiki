@@ -26,7 +26,7 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
-* [Template of integration with a REST endpoint](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-with-a-REST-endpoint)
+* [Template of integration with RESTful endpoint(s)](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-with-RESTful-endpoint(s))
 
 * [React development framework](https://reactjs.org/docs/getting-started.html)
 
